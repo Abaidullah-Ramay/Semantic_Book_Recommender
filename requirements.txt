@@ -1,0 +1,81 @@
+# ===== CORE AI/ML STACK =====
+aiofiles
+aiohttp
+aiosignal
+annotated-types
+anyio
+argon2-cffi
+argon2-cffi-bindings
+attrs
+chromadb
+click
+dataclasses-json
+fastapi
+flatbuffers
+frozenlist
+gradio
+gradio_client
+huggingface-hub
+langchain
+langchain-chroma
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+langsmith
+numpy
+onnxruntime
+openai
+pandas
+pydantic
+pydantic_core
+requests
+safetensors
+scikit-learn
+sentence-transformers
+sqlalchemy
+tiktoken
+tokenizers
+torch
+tqdm
+transformers
+uvicorn
+
+# ===== VISUALIZATION =====
+beautifulsoup4
+matplotlib
+seaborn
+contourpy
+cycler
+fonttools
+kiwisolver
+pillow
+pyparsing
+
+# ===== DEVELOPMENT TOOLS =====
+debugpy         # Debugging
+ipykernel       # Jupyter
+ipython
+jedi           # Autocomplete
+jupyterlab
+mypy-extensions # Type checking
+pytest         # Testing
+pytest-asyncio
+ruff           # Linting
+types-python-dateutil # Type stubs
+typing-extensions
+watchfiles     # Auto-reload
+
+# ===== UTILITIES =====
+certifi
+charset-normalizer
+filelock
+packaging
+platformdirs
+python-dateutil
+python-dotenv
+pyyaml
+regex
+tenacity
+kaggle-hub
+transformers
